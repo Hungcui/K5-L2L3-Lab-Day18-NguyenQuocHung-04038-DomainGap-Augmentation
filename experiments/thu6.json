@@ -1,0 +1,19 @@
+{
+  "note": "Từ thu3, tăng số lần lặp ảnh thật (real=3 -> 90 ảnh thật + 100 ảnh synth) để cân bằng đóng góp giữa hai miền dữ liệu.",
+  "real": 3,
+  "synth": {
+    "count": 100
+  },
+  "augment": {
+    "fliplr": 0.5,
+    "hsv_h": 0.015,
+    "hsv_s": 0.5,
+    "hsv_v": 0.35,
+    "translate": 0.1,
+    "scale": 0.3
+  },
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

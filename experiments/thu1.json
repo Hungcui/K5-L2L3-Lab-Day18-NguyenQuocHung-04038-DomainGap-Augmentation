@@ -1,0 +1,12 @@
+{
+  "note": "Thêm 200 ảnh mô phỏng chưa lọc vào 30 ảnh thật để đo tác động trộn synthetic lên AP50 ảnh thật và lớp person.",
+  "real": 1,
+  "synth": {
+    "count": 200
+  },
+  "augment": {},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

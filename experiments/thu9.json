@@ -1,0 +1,27 @@
+{
+  "note": "Từ thu8, thêm mosaic=0.5 và dán thêm người đi bộ (paste_person=2) cùng biến đổi sáng/mờ nhẹ trên ảnh train thật để bổ sung lớp person.",
+  "real": 3,
+  "synth": {
+    "count": 100
+  },
+  "augment": {
+    "fliplr": 0.5,
+    "hsv_h": 0.015,
+    "hsv_s": 0.5,
+    "hsv_v": 0.35,
+    "translate": 0.1,
+    "scale": 0.3,
+    "mosaic": 0.5
+  },
+  "offline": {
+    "copies": 1,
+    "apply_to": "real",
+    "paste_person": 2,
+    "brightness": 0.2,
+    "contrast": 0.2,
+    "blur": 0.8
+  },
+  "iterations": 800,
+  "imgsz": 640,
+  "freeze": 0
+}

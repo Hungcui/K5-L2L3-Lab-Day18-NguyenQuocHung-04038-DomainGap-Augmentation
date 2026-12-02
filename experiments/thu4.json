@@ -1,0 +1,22 @@
+{
+  "note": "Lọc 100 ảnh synthetic chỉ giữ điều kiện ban ngày không mưa không sương (night=0, rain=0, fog=0) cho sát bối cảnh ảnh thật.",
+  "real": 1,
+  "synth": {
+    "count": 100,
+    "night": 0,
+    "rain": 0,
+    "fog": 0
+  },
+  "augment": {
+    "fliplr": 0.5,
+    "hsv_h": 0.015,
+    "hsv_s": 0.5,
+    "hsv_v": 0.35,
+    "translate": 0.1,
+    "scale": 0.3
+  },
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

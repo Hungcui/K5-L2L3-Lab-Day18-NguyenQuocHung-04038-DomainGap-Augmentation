@@ -1,0 +1,92 @@
+{
+  "name": "thu10",
+  "protocol": 2,
+  "seed": 0,
+  "config": {
+    "note": "Thay FDA bị loang màu bằng khớp histogram (style=hist) kèm paste_person=2 trên ảnh synth, tăng real=4 và mosaic=0.5 để thu hẹp domain gap.",
+    "real": 4,
+    "synth": {
+      "count": 100
+    },
+    "augment": {
+      "fliplr": 0.5,
+      "hsv_h": 0.015,
+      "hsv_s": 0.5,
+      "hsv_v": 0.35,
+      "translate": 0.1,
+      "scale": 0.3,
+      "mosaic": 0.5
+    },
+    "offline": {
+      "copies": 1,
+      "apply_to": "synth",
+      "style": "hist",
+      "paste_person": 2
+    },
+    "iterations": 800,
+    "imgsz": 640,
+    "freeze": 0
+  },
+  "train_images": {
+    "real": 120,
+    "synth": 100,
+    "augmented": 100
+  },
+  "device": "0",
+  "train_seconds": 155,
+  "labels": "ce9df3b2225e",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 34,
+        "tp": 14,
+        "fp": 5,
+        "ap50": 57.0,
+        "recall": 41.2,
+        "precision": 73.7
+      },
+      "car": {
+        "support": 104,
+        "tp": 65,
+        "fp": 15,
+        "ap50": 67.4,
+        "recall": 62.5,
+        "precision": 81.2
+      },
+      "all": {
+        "support": 138,
+        "tp": 79,
+        "fp": 20,
+        "ap50": 62.2,
+        "recall": 57.2,
+        "precision": 79.8
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 25,
+        "fp": 1,
+        "ap50": 96.2,
+        "recall": 96.2,
+        "precision": 96.2
+      },
+      "car": {
+        "support": 22,
+        "tp": 22,
+        "fp": 2,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 91.7
+      },
+      "all": {
+        "support": 48,
+        "tp": 47,
+        "fp": 3,
+        "ap50": 98.1,
+        "recall": 97.9,
+        "precision": 94.0
+      }
+    }
+  }
+}
